@@ -52,7 +52,7 @@ To use this project, follow these steps:
 
 1. **Clone the repository:**
    ```bash
-   https://github.com/hemuhemant9630/AI-Resume-Analyzer-and-LinkedIn-Scraper-using-Generative-AI.git
+   https://github.com/tripathiaditya21/Resume-Analyzer-and-Job-Scrapper.git
    ```
 2. **Install the required packages:**
    ```bash
